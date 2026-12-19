@@ -1,0 +1,9 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "movieverse",
+  "main": "cloudflare/worker.ts",
+  "compatibility_date": "2026-06-01",
+  // Attach to a proxied route with an existing origin, not a Worker custom domain.
+  "workers_dev": false,
+  "preview_urls": false
+}
